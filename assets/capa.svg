@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Luiz Felipe de Oliveira Gomes</title>
+  <desc id="desc">Portfólio de sistemas de controle, automação e desenvolvimento de software. Estudante de Ciências e Tecnologia na UFRN, com ênfase em Tecnologia da Computação.</desc>
+  <rect width="1280" height="340" rx="22" fill="#102b3e"/>
+  <path d="M0 314h1280" stroke="#214256"/>
+  <rect x="50" y="50" width="6" height="205" rx="3" fill="#5ed1b6"/>
+  <text x="82" y="77" fill="#88b4c5" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">CONTROLE / AUTOMAÇÃO / SOFTWARE</text>
+  <text x="79" y="143" fill="#f5f4ec" font-family="Arial, sans-serif" font-size="58" font-weight="700">Luiz Felipe</text>
+  <text x="82" y="182" fill="#bfd2dc" font-family="Arial, sans-serif" font-size="25">de Oliveira Gomes</text>
+  <text x="82" y="232" fill="#f5f4ec" font-family="Arial, sans-serif" font-size="19">Ciências e Tecnologia · UFRN</text>
+  <text x="82" y="260" fill="#88b4c5" font-family="Arial, sans-serif" font-size="16">5º semestre · Ênfase em Tecnologia da Computação</text>
+  <g transform="translate(827 56)">
+    <rect width="392" height="228" rx="15" fill="#16384c" stroke="#32566a"/>
+    <text x="24" y="33" fill="#88b4c5" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">DA LEITURA À AÇÃO</text>
+    <path d="M25 71h343M25 109h343M25 147h343M65 60v103M128 60v103M191 60v103M254 60v103M317 60v103" stroke="#244b60" stroke-width="1"/>
+    <path d="M27 149c27 0 36-3 50-20s23-46 46-53 34 11 46 26 20 19 33 12 21-20 37-15 19 11 34 7 19-4 35-3 36 0 58 0" fill="none" stroke="#5ed1b6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="366" cy="103" r="4" fill="#f4d49a"/>
+    <path d="M25 179h342" stroke="#32566a"/>
+    <text x="25" y="205" fill="#bfd2dc" font-family="Arial, sans-serif" font-size="14">MEDIR</text>
+    <path d="M89 200h21m-5-4 5 4-5 4" fill="none" stroke="#5ed1b6"/>
+    <text x="124" y="205" fill="#bfd2dc" font-family="Arial, sans-serif" font-size="14">ENTENDER</text>
+    <path d="M219 200h21m-5-4 5 4-5 4" fill="none" stroke="#5ed1b6"/>
+    <text x="253" y="205" fill="#bfd2dc" font-family="Arial, sans-serif" font-size="14">CONTROLAR</text>
+  </g>
+</svg>
