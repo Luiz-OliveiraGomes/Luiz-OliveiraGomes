@@ -81,6 +81,18 @@ Quero aprofundar a aplicação de software em **sistemas de controle**, **automa
 
 Os repositórios incluem trabalhos acadêmicos e projetos colaborativos. Os créditos de professores, colegas e materiais de base estão registrados em cada projeto.
 
+## 🟡 Minhas contribuições em modo arcade
+
+O Pac-Man percorre meu histórico de contribuições no GitHub. A animação é atualizada diariamente.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luiz-OliveiraGomes/Luiz-OliveiraGomes/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luiz-OliveiraGomes/Luiz-OliveiraGomes/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man animado percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/Luiz-OliveiraGomes/Luiz-OliveiraGomes/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+<sub>Animação com [Pac-Man Contribution Graph](https://github.com/abozanona/pacman-contribution-graph).</sub>
+
 ---
 
 **Vamos conversar sobre controle, computação e projetos de engenharia.**
