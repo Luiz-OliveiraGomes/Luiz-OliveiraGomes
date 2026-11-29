@@ -1,16 +1,36 @@
-<img src="assets/capa.svg" alt="Luiz Felipe de Oliveira Gomes. Sistemas de controle, automação e desenvolvimento de software. Ciências e Tecnologia na UFRN." width="100%">
+<img src="assets/capa-animada.gif" alt="Luiz Felipe de Oliveira Gomes. Sistemas de controle, automação e desenvolvimento de software. Ciências e Tecnologia na UFRN." width="100%">
 
-Sou **Luiz Felipe**, estudante do **5º semestre de Ciências e Tecnologia na UFRN**, com ênfase em **Tecnologia da Computação**. Meu principal interesse está em **sistemas de controle e automação**, especialmente na conexão entre programação, sistemas embarcados e processos físicos.
+<table>
+<tr>
+<td width="240" align="center">
+<img src="assets/luiz-felipe.jpeg" alt="Luiz Felipe na praia ao pôr do sol" width="220">
+<br><strong>Luiz Felipe</strong><br>Computação + controle
+</td>
+<td>
 
-Uso este espaço para documentar projetos acadêmicos, explorar aplicações práticas e acompanhar minha evolução no desenvolvimento de software.
+### Olá, eu sou o Luiz! 👋
 
-[LinkedIn](https://www.linkedin.com/in/luiz-felipe-086b02240/) &nbsp; / &nbsp; [E-mail institucional](mailto:luiz.gomes.703@ufrn.edu.br) &nbsp; / &nbsp; [Todos os repositórios](https://github.com/Luiz-OliveiraGomes?tab=repositories)
+Sou estudante do **5º semestre de Ciências e Tecnologia na UFRN**, com ênfase em **Tecnologia da Computação**.
+
+🟦 Meu foco está em **sistemas de controle e automação**. Gosto de conectar programação, sistemas embarcados e processos físicos.
+
+🟨 Aqui compartilho projetos acadêmicos, aplicações práticas e minha evolução no desenvolvimento de software.
+
+🟪 **Medir, entender e controlar:** é nessa direção que quero seguir.
+
+**[LinkedIn](https://www.linkedin.com/in/luiz-felipe-086b02240/)** · **[E-mail institucional](mailto:luiz.gomes.703@ufrn.edu.br)** · **[Repositórios](https://github.com/Luiz-OliveiraGomes?tab=repositories)**
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Projetos em destaque
 
-### 01 / Supervisão de processos
+<img src="assets/projetos-animados.gif" alt="Ilustrações animadas de níveis em tanques, semáforo e curva matemática" width="100%">
+
+### 🟦 01 / Supervisão de processos
 
 **[SupTanques](https://github.com/Luiz-OliveiraGomes/suptanques)**
 
@@ -18,7 +38,7 @@ Sistema supervisório para uma planta **simulada de dois tanques**, com servidor
 
 `C++17` · `Qt` · `TCP/IP` · `Simulação de processos`
 
-### 02 / Controle embarcado
+### 🟨 02 / Controle embarcado
 
 **[Semáforo inteligente com ESP32](https://github.com/Luiz-OliveiraGomes/semaforo-inteligente-esp32)**
 
@@ -26,7 +46,7 @@ Protótipo acadêmico para vias escolares, com ajuste de tempo por sensores de d
 
 `ESP32` · `C++` · `Arduino IDE` · `Sensores` · `IoT`
 
-### 03 / Tecnologia para aprender matemática
+### 🟪 03 / Tecnologia para aprender matemática
 
 **[Aula Interativa](https://github.com/Luiz-OliveiraGomes/aula-interativa)**
 
