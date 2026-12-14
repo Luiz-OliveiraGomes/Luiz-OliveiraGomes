@@ -9,6 +9,8 @@
 <a href="https://github.com/Luiz-OliveiraGomes?tab=repositories"><img src="assets/repos.svg" alt="Explorar repositórios" height="36"></a>
 </p>
 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Luiz-OliveiraGomes&amp;label=Visitas+ao+perfil&amp;color=7550b8&amp;style=flat-square" alt="Contador de visitas ao perfil"></p>
+
 ---
 
 ## 👨‍💻 Sobre mim
@@ -72,9 +74,9 @@ Protótipo acadêmico para vias escolares. Ajuste de tempo por sensores de dist�
 
 **Tecnologia para aprender matemática**
 
-Evolução de uma plataforma de Álgebra Linear e Cálculo com **36 atividades interativas**, gráficos, parâmetros editáveis e explorações de integrais duplas e triplas. Créditos dos desenvolvedores originais preservados.
+Plataforma de Álgebra Linear e Cálculo com **53 atividades interativas**, gráficos da biblioteca própria AulaGraph, parâmetros editáveis e explorações de integrais duplas e triplas. O Aula Assistente ajuda a usar os gráficos e a resolver exercícios.
 
-<img src="assets/js.svg" alt="js" height="30"> <img src="assets/php.svg" alt="php" height="30"> <img src="assets/geogebra.svg" alt="geogebra" height="30">
+<img src="assets/js.svg" alt="JavaScript" height="30"> <img src="assets/php.svg" alt="PHP" height="30"> <img src="assets/aulagraph.svg" alt="AulaGraph" height="30">
 
 **[Explorar o projeto →](https://github.com/Luiz-OliveiraGomes/aula-interativa)**
 
